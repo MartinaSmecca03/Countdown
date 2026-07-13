@@ -1,0 +1,41 @@
+*{
+  box-sizing: border-box;
+  margin:0;
+  padding: 0;
+}
+
+.countdown{
+  position: absolute;
+  top: 15%;
+  font-size: 40px;
+}
+
+body{
+  height: 100vh;
+  background: radial-gradient(circle at center, rgb(255, 255, 255)0%, pink 30%, rgb(238, 111, 132)90%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2%;
+}
+
+#timer{
+  font-size: 60px;
+}
+
+button{
+  width: 60px;
+}
+
+#input,
+button{
+    height: 30px;
+}
+
+@media(max-width:320px){
+  .countdown{
+    font-size: 32px;
+    top:2%;
+  }
+}
