@@ -4,6 +4,10 @@ Un semplice countdown realizzato con HTML, CSS e JavaScript.
 
 Il progetto permette di impostare un tempo in secondi e avviare un conto alla rovescia con possibilità di pausa, ripresa e reset.
 
+## Anteprima
+
+![Countdown](screenshot.png)
+
 ## Funzionalità
 
 - Start del countdown
